@@ -1,0 +1,34 @@
+    1  git clonehttps://github.com/nikitinakateruna123-ux/HW_10.git
+    2  cd HW_10
+    3  git clone https://github.com/nikitinakateruna123-ux/HW_10.git
+    4  cd HW_10
+    5  touch text_ignore.txt
+    6  nano .gitignore
+    7  git status
+    8  git add .
+    9  git status
+   10  git commit -m "Add text_ignore.txt to gitignore"
+   11  touch main_test.txt
+   12  git add .
+   13  git commit -m "Add main_test.txt file"
+   14  git status
+   15  it checkout -b develop
+   16  git checkout -b develop
+   17  gitbrunch
+   18  git brunch
+   19  git status
+   20  git add
+   21  git commit -m "Update develop_test.txt"
+   22  echo "just a small change" >> develop_test.txt
+   23  git status
+   24  git add develop_test.txt
+   25  git commit -m "Add develop_test.txt and update it"
+   26  git status
+   27  “git add .” 
+   28  git add
+   29  git checkout main
+   30  git branch
+   31  git merge develop
+   32  git log -
+   33  git log --oneline
+   34  history > command_list.csv
